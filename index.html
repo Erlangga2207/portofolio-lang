@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Junior Developer</title>
+  <meta name="description" content="Portfolio website of a professional software developer.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="bg-gray-950 text-gray-100 font-sans">
+
+    <!-- 🔹 Canvas Background for Floating Particles -->
+  <canvas id="particle-canvas" class="absolute inset-0 z-0"></canvas>
+
+  <!-- 🔹 Main Content (z-10 so it’s above canvas) -->
+  <main class="relative z-10">
+
+    <!-- AOS (Animate On Scroll) -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<!-- Typed.js (Untuk animasi teks mengetik) -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+
+<!-- HERO -->
+<section id="hero" class="min-h-screen flex flex-col items-center justify-center text-center p-6 relative overflow-hidden">
+  <!-- Floating wrapper -->
+  <div class="floating-wrapper relative">
+    <img src="assets/profile.jpg" alt="Profile Picture" data-aos="zoom-in"
+      class="profile-photo rounded-full w-56 h-56 object-cover mb-6 glow-hover shadow-lg">
+  </div>
+
+  <h1 class="gradient-text text-4xl font-bold">Erlangga Haryo Pangestu</h1>
+  <p class="text-lg text-gray-400 mb-5">Junior Software Developer</p>
+
+  <div class="flex gap-4">
+    <a href="assets/Erlangga_cv.jpg" download class="btn-primary">
+  Download CV
+</a>
+    <a href="#projects" class="btn-secondary">See Projects</a>
+  </div>
+</section>
+
+<!-- ABOUT ME -->
+<section id="about" class="py-20 text-center bg-[#0a0f1e] text-gray-300" data-aos="fade-up">
+  <h2 class="text-4xl font-bold text-cyan-400 mb-8">About Me</h2>
+  
+  <div class="max-w-3xl mx-auto bg-[#0d1428] bg-opacity-60 p-8 rounded-2xl shadow-lg border border-cyan-500/10 hover:border-cyan-400/30 transition duration-500 aos-init aos-animate" data-aos="fade-up" data-aos-delay="200">
+    <p class="text-lg leading-relaxed mb-4">
+      Saya adalah seorang <span class="text-cyan-400 font-semibold">software engineer muda</span> yang berfokus pada pengembangan aplikasi berbasis web dengan pendekatan modern dan efisien.
+    </p>
+    <p class="text-lg leading-relaxed mb-4">
+      Saya memiliki ketertarikan kuat dalam membangun tampilan antarmuka interaktif, memadukan teknologi <span class="text-cyan-400 font-semibold">frontend dan backend</span> untuk menciptakan pengalaman pengguna yang optimal.
+    </p>
+    <p class="text-lg leading-relaxed">
+      Saat ini saya terus mengasah kemampuan melalui berbagai <span class="text-cyan-400 font-semibold">proyek pribadi dan kolaboratif</span>, dengan semangat untuk belajar, berkembang, dan beradaptasi dengan tren teknologi terbaru.
+    </p>
+  </div>
+</section>
+
+  <!-- JOURNEY SECTION -->
+<section id="projects" class="py-20 bg-gray-900/50 text-center">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-10 text-cyan-400">My Journey</h2>
+    
+    <div class="journey-grid">
+      <!-- PKL / Internship -->
+      <article class="journey-card">
+        <div class="journey-icon">💼</div>
+        <h3>PT. Chakra Tunggal Elekrindo</h3>
+        <p class="muted">Melaksanakan PKL selama 4 bulan</p>
+        <p>PT. Chakra Tunggal Elekrindo merupakan perusahaan yang bergerak di bidang produksi peralatan elektro dan elektronika.
+        </p>
+      </article>
+
+      <!-- Certificate 1 -->
+      <article class="journey-card">
+        <div class="journey-icon">📜</div>
+        <h3>Melaksanakan Uji Kompetensi</h3>
+        <p class="muted">Uji pemahaman perangkat lunak</p>
+        <p>membuat dan menguasai Laravel untuk projek membuat aplikasi e-commerce lengkap dengan sistem CRUD</p>
+      </article>
+
+      <!-- Certificate 2 -->
+      <article class="journey-card">
+        <div class="journey-icon">🏆</div>
+        <h3>MLBB Competition</h3>
+        <p class="muted">Mewakili sekolah untuk kompetisi tounament MLBB antar SMA/SMK sederajat sekabupaten di Subang STIESA</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="py-20 bg-gray-900/50 text-center">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-10 text-cyan-400">My Skill</h2>
+
+    <div class="skills-list">
+      <!-- Skill item -->
+      <div class="skill-item">
+        <img src="assets/icons/html5.svg" alt="HTML">
+        <div class="skill-info">
+          <span class="skill-name">HTML</span>
+          <div class="skill-bar"><div class="skill-progress" style="--percent: 95%"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-item">
+        <img src="assets/icons/css.svg" alt="CSS">
+        <div class="skill-info">
+          <span class="skill-name">CSS</span>
+          <div class="skill-bar"><div class="skill-progress" style="--percent: 90%"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-item">
+        <img src="assets/icons/javascript.svg" alt="JavaScript">
+        <div class="skill-info">
+          <span class="skill-name">JavaScript</span>
+          <div class="skill-bar"><div class="skill-progress" style="--percent: 85%"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-item">
+        <img src="assets/icons/python.svg" alt="Python">
+        <div class="skill-info">
+          <span class="skill-name">Python</span>
+          <div class="skill-bar"><div class="skill-progress" style="--percent: 75%"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-item">
+        <img src="assets/icons/php.svg" alt="PHP">
+        <div class="skill-info">
+          <span class="skill-name">PHP</span>
+          <div class="skill-bar"><div class="skill-progress" style="--percent: 70%"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-item">
+        <img src="assets/icons/laravel.svg" alt="Laravel">
+        <div class="skill-info">
+          <span class="skill-name">Laravel</span>
+          <div class="skill-bar"><div class="skill-progress" style="--percent: 80%"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-item">
+        <img src="assets/icons/github.svg" alt="GitHub">
+        <div class="skill-info">
+          <span class="skill-name">GitHub</span>
+          <div class="skill-bar"><div class="skill-progress" style="--percent: 85%"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-item">
+        <img src="assets/icons/tailwindcss.svg" alt="Tailwind CSS">
+        <div class="skill-info">
+          <span class="skill-name">Tailwind CSS</span>
+          <div class="skill-bar"><div class="skill-progress" style="--percent: 80%"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-item">
+        <img src="assets/icons/bootstrap.svg" alt="Bootstrap">
+        <div class="skill-info">
+          <span class="skill-name">Bootstrap</span>
+          <div class="skill-bar"><div class="skill-progress" style="--percent: 85%"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-item">
+        <img src="assets/icons/vercel.svg" alt="Vercel">
+        <div class="skill-info">
+          <span class="skill-name">Vercel</span>
+          <div class="skill-bar"><div class="skill-progress" style="--percent: 75%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-20 bg-gray-900/50 text-center">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-10 text-cyan-400">Projects</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="project-card glow-hover bg-gray-900 rounded-2xl overflow-hidden p-4">
+          <img src="assets/projects/projects1.png" alt="Project 1" class="rounded-lg mb-4 w-full h-48 object-cover">
+          <h3 class="text-lg font-semibold text-cyan-300">Portfolio Website</h3>
+          <p class="text-gray-400 text-sm mt-2">Modern portofolio dengan menggunakan HTML, TailwindCSS, dan JavaScript.</p>
+        </div>
+
+        <div class="project-card glow-hover bg-gray-900 rounded-2xl overflow-hidden p-4">
+          <img src="assets/projects/projects2.jpg" alt="Project 2" class="rounded-lg mb-4 w-full h-48 object-cover">
+          <h3 class="text-lg font-semibold text-cyan-300">E-commerce Dashboard</h3>
+          <p class="text-gray-400 text-sm mt-2">frontend e-commerce dashboard menggunakan laravel lengkap dengan Data Base dan CRUD yang berfungsi.</p>
+        </div>
+
+        <div class="project-card glow-hover bg-gray-900 rounded-2xl overflow-hidden p-4">
+          <img src="assets/projects/projects3.jpg" alt="Project 3" class="rounded-lg mb-4 w-full h-48 object-cover">
+          <h3 class="text-lg font-semibold text-cyan-300">PT.FathForce</h3>
+          <p class="text-gray-400 text-sm mt-2">Mengerjakan Projek bersama PT.FathForce sebagai pendamping professional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+<section id="education" class="min-h-screen flex flex-col items-center justify-center text-center p-8 bg-black/40 backdrop-blur-md relative overflow-hidden">
+  <h2 class="text-4xl font-bold text-cyan-400 mb-10">Education Journey</h2>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10 max-w-6xl">
+    
+    <!-- SD -->
+    <div class="edu-card group">
+      <div class="edu-logo-wrapper">
+        <img src="assets/sd.png" alt="SD Logo" class="edu-logo">
+      </div>
+      <h3 class="text-xl font-semibold text-cyan-300 mt-4">SD Negeri Rangdu</h3>
+      <p class="text-gray-400 text-sm">2013 - 2019</p>
+    </div>
+
+    <!-- SMP -->
+    <div class="edu-card group">
+      <div class="edu-logo-wrapper">
+        <img src="assets/smp.png" alt="SMP Logo" class="edu-logo">
+      </div>
+      <h3 class="text-xl font-semibold text-cyan-300 mt-4">SMP Negeri 2 Pusakanagara</h3>
+      <p class="text-gray-400 text-sm">2019 - 2022</p>
+    </div>
+
+    <!-- SMK -->
+    <div class="edu-card group">
+      <div class="edu-logo-wrapper">
+        <img src="assets/smk.png" alt="SMK Logo" class="edu-logo">
+      </div>
+      <h3 class="text-xl font-semibold text-cyan-300 mt-4">SMK Negeri 1 Pusakanagara</h3>
+      <p class="text-gray-400 text-sm">2022 - 2025</p>
+    </div>
+
+    <!-- Kuliah -->
+    <div class="edu-card group">
+      <div class="edu-logo-wrapper">
+        <img src="assets/polsub.png" alt="Polsub Logo" class="edu-logo">
+      </div>
+      <h3 class="text-xl font-semibold text-cyan-300 mt-4">Politeknik Negeri Subang</h3>
+      <p class="text-gray-400 text-sm">2025 - Sekarang</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="py-20 text-center bg-[#0a0f1e] text-gray-300" data-aos="fade-up">
+  <h2 class="text-4xl font-bold text-cyan-400 mb-8 gradient-text">Contact Me</h2>
+  <p class="max-w-2xl mx-auto text-gray-400 mb-12">
+    Ingin berdiskusi atau berkolaborasi? Kirim pesanmu di sini, aku akan segera membalas secepatnya 💬
+  </p>
+
+  <!-- Form Contact -->
+  <form id="contactForm" action="https://formspree.io/f/xkndjzpw" method="POST"
+    class="max-w-xl mx-auto bg-[#0d1428]/70 p-8 rounded-2xl border border-cyan-400/30 shadow-[0_0_25px_rgba(0,255,255,0.1)] transition-all duration-500 hover:shadow-[0_0_35px_rgba(0,255,255,0.4)] neon-element">
+
+    <div class="mb-5">
+      <input type="text" name="name" placeholder="Your Name" required
+        class="w-full p-3 rounded-md bg-[#10172b] border border-cyan-400/20 focus:border-cyan-400 outline-none text-gray-200 transition duration-300">
+    </div>
+
+    <div class="mb-5">
+      <input type="email" name="email" placeholder="Your Email" required
+        class="w-full p-3 rounded-md bg-[#10172b] border border-cyan-400/20 focus:border-cyan-400 outline-none text-gray-200 transition duration-300">
+    </div>
+
+    <div class="mb-5">
+      <textarea name="message" rows="5" placeholder="Your Message" required
+        class="w-full p-3 rounded-md bg-[#10172b] border border-cyan-400/20 focus:border-cyan-400 outline-none text-gray-200 transition duration-300"></textarea>
+    </div>
+
+    <button type="submit"
+      class="relative overflow-hidden bg-cyan-500 hover:bg-cyan-400 text-white font-semibold py-3 px-8 rounded-md transition-all duration-300 glow-hover">
+      <span class="relative z-10">Send Message</span>
+      <span class="absolute inset-0 bg-gradient-to-r from-cyan-400 to-blue-500 opacity-0 hover:opacity-100 transition-opacity duration-500"></span>
+    </button>
+
+    <!-- Alert sukses -->
+    <p id="formAlert" class="mt-6 text-sm font-semibold text-cyan-400 hidden transition-all duration-500"></p>
+  </form>
+</section>
+
+<!-- SCRIPT -->
+<script>
+  document.getElementById('contactForm').addEventListener('submit', async function (e) {
+    e.preventDefault();
+    const form = e.target;
+    const alertBox = document.getElementById('formAlert');
+
+    // Kirim form ke Formspree
+    const response = await fetch(form.action, {
+      method: form.method,
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    });
+
+    if (response.ok) {
+      alertBox.textContent = '✅ Pesanmu sudah terkirim! Terima kasih sudah menghubungi 🙌';
+      alertBox.classList.remove('hidden');
+      alertBox.classList.add('opacity-100');
+      form.reset();
+    } else {
+      alertBox.textContent = '❌ Gagal mengirim pesan. Coba lagi nanti ya.';
+      alertBox.classList.remove('hidden');
+      alertBox.classList.add('text-red-400');
+    }
+
+    // Hilangkan alert setelah 5 detik
+    setTimeout(() => {
+      alertBox.classList.add('hidden');
+      alertBox.textContent = '';
+    }, 5000);
+  });
+</script>
+
+  <script src="scripts.js"></script>
+  <!-- AOS Animation -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true,
+    easing: 'ease-in-out'
+  });
+</script>
+</body>
+</html>

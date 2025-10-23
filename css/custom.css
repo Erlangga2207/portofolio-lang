@@ -1,0 +1,558 @@
+/* custom.css */
+::selection {
+  background-color: #6366f1;
+  color: white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+/* Efek glow cyan berdenyut */
+.glow-hover {
+  transition: all 0.3s ease;
+}
+
+.glow-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(6, 182, 212, 0.5),
+              0 0 30px rgba(6, 182, 212, 0.2);
+  animation: glowPulse 2s infinite ease-in-out;
+}
+
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(6, 182, 212, 0.3),
+                0 0 20px rgba(6, 182, 212, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(6, 182, 212, 0.6),
+                0 0 50px rgba(6, 182, 212, 0.3);
+  }
+}
+
+/* Tambahkan efek ke elemen utama */
+img.profile-photo,
+.project-card,
+.skill-card,
+.contact-form {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+img.profile-photo:hover,
+.project-card:hover,
+.skill-card:hover,
+.contact-form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.4);
+}
+/* === Custom Styles === */
+
+/* Efek glow cyan berdenyut */
+.glow-hover {
+  transition: all 0.4s ease;
+}
+
+.glow-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(6, 182, 212, 0.8),
+              0 0 45px rgba(6, 182, 212, 0.5);
+  animation: glowPulse 2s infinite ease-in-out;
+}
+
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(6, 182, 212, 0.6),
+                0 0 30px rgba(6, 182, 212, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 35px rgba(6, 182, 212, 1),
+                0 0 70px rgba(6, 182, 212, 0.7);
+  }
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #06b6d4;
+  color: white;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  transition: all 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #0891b2;
+  box-shadow: 0 0 25px rgba(6, 182, 212, 0.8);
+  transform: translateY(-3px);
+}
+
+.btn-secondary {
+  border: 2px solid #06b6d4;
+  color: #06b6d4;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+  background-color: #06b6d4;
+  color: #fff;
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.7);
+  transform: translateY(-3px);
+}
+/* === 🌌 Neon Particle Hover Effect for All Interactive Elements === */
+.neon-element {
+  position: relative;
+  overflow: hidden;
+}
+
+.neon-element::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, rgba(0,255,255,0.3) 0%, transparent 70%);
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 0.5s ease;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+.neon-element:hover::before {
+  opacity: 1;
+  transform: scale(1.4);
+  animation: particle-pulse 1.8s infinite ease-in-out alternate;
+}
+
+/* Floating glowing dust particles */
+@keyframes particle-pulse {
+  0% {
+    box-shadow:
+      0 0 6px rgba(0,255,255,0.4),
+      10px -10px 8px rgba(0,255,255,0.25),
+      -15px 10px 10px rgba(0,255,255,0.25),
+      5px 15px 6px rgba(0,255,255,0.3);
+  }
+  50% {
+    box-shadow:
+      -10px 10px 12px rgba(0,255,255,0.35),
+      15px -5px 10px rgba(0,255,255,0.25),
+      -8px -10px 14px rgba(0,255,255,0.3);
+  }
+  100% {
+    box-shadow:
+      0 0 8px rgba(0,255,255,0.5),
+      8px 12px 8px rgba(0,255,255,0.25),
+      -12px -8px 10px rgba(0,255,255,0.3);
+  }
+}
+/* === ⚡ Floating Neon Effect for Profile Section === */
+.profile, .profile-img, #profile img {
+  position: relative;
+  display: inline-block;
+  border-radius: 50%;
+  box-shadow: 0 0 25px rgba(0,255,255,0.25),
+              0 0 50px rgba(0,255,255,0.15),
+              inset 0 0 10px rgba(0,255,255,0.1);
+  animation: floatProfile 6s ease-in-out infinite, glowPulse 3s ease-in-out infinite;
+  transition: all 0.4s ease;
+  transform-origin: center;
+}
+
+/* Hover efek naik + cahaya bertambah */
+.profile:hover img,
+.profile-img:hover,
+#profile img:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 35px rgba(0,255,255,0.5),
+              0 0 70px rgba(0,255,255,0.3),
+              inset 0 0 15px rgba(0,255,255,0.4);
+}
+
+/* Animasi mengambang */
+@keyframes floatProfile {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Animasi glow berdenyut lembut */
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 25px rgba(0,255,255,0.25),
+                0 0 50px rgba(0,255,255,0.15),
+                inset 0 0 10px rgba(0,255,255,0.1);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(0,255,255,0.45),
+                0 0 80px rgba(0,255,255,0.25),
+                inset 0 0 15px rgba(0,255,255,0.3);
+  }
+}
+/* ===== JOURNEY SECTION ===== */
+.journey-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.journey-card {
+  position: relative;
+  background: rgba(10, 10, 20, 0.8);
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  border-radius: 1rem;
+  padding: 2rem;
+  text-align: center;
+  backdrop-filter: blur(12px);
+  transition: all 0.4s ease;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.1);
+}
+
+.journey-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.5),
+              0 0 60px rgba(0, 255, 255, 0.2);
+  border-color: rgba(0, 255, 255, 0.6);
+}
+
+.journey-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(0,255,255,0.15), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.journey-card:hover::before {
+  opacity: 1;
+}
+
+.journey-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: cyan;
+  text-shadow: 0 0 10px rgba(0,255,255,0.7);
+}
+
+.journey-card h3 {
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.journey-card p {
+  color: #aaa;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+/* Button glow on hover */
+.journey-card .btn-ghost {
+  border: 1px solid rgba(0,255,255,0.3);
+  color: cyan;
+  transition: all 0.3s ease;
+}
+
+.journey-card .btn-ghost:hover {
+  background: rgba(0,255,255,0.1);
+  box-shadow: 0 0 15px rgba(0,255,255,0.5);
+  transform: scale(1.05);
+}
+/* ===== SKILLS SECTION ===== */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 2rem;
+  justify-items: center;
+  margin-top: 2rem;
+}
+
+.skill-card {
+  background: rgba(10, 10, 20, 0.8);
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  text-align: center;
+  transition: all 0.4s ease;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.4),
+              0 0 50px rgba(0, 255, 255, 0.2);
+  border-color: rgba(0, 255, 255, 0.5);
+}
+
+.skill-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(0,255,255,0.15), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.skill-card:hover::before {
+  opacity: 1;
+}
+
+/* Skill title */
+.skill-card h3 {
+  color: #fff;
+  margin-top: 1rem;
+  font-size: 1rem;
+}
+
+/* Chart Circle Style */
+.chart {
+  --size: 100px;
+  --border: 10px;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  position: relative;
+  background: conic-gradient(cyan calc(var(--percent, 0) * 1%), rgba(255,255,255,0.1) 0%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 1s ease;
+}
+
+.chart::after {
+  content: attr(data-percent) '%';
+  position: absolute;
+  color: cyan;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-shadow: 0 0 10px cyan;
+}
+
+.skill-card:hover .chart {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0,255,255,0.6);
+}
+/* ===== SKILL SECTION VERTICAL STYLE ===== */
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  background: rgba(10, 10, 20, 0.8);
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  padding: 1rem 1.2rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.15);
+  transition: all 0.4s ease;
+  overflow: hidden;
+  position: relative;
+}
+
+.skill-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.4),
+              0 0 50px rgba(0, 255, 255, 0.25);
+  border-color: rgba(0, 255, 255, 0.5);
+}
+
+.skill-item img {
+  width: 45px;
+  height: 45px;
+  margin-right: 1rem;
+  filter: drop-shadow(0 0 5px cyan);
+  transition: transform 0.3s ease;
+}
+
+.skill-item:hover img {
+  transform: scale(1.1);
+}
+
+.skill-info {
+  flex: 1;
+}
+
+.skill-name {
+  color: #fff;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.4rem;
+  letter-spacing: 0.5px;
+}
+
+.skill-bar {
+  width: 100%;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 5px;
+  overflow: hidden;
+  position: relative;
+}
+
+.skill-progress {
+  height: 100%;
+  width: var(--percent);
+  background: linear-gradient(90deg, cyan, #00ffffa1, #00ffe0);
+  border-radius: 5px;
+  box-shadow: 0 0 15px cyan;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 1.5s ease-in-out;
+}
+
+/* Animasi saat muncul di layar */
+.skill-item.visible .skill-progress {
+  transform: scaleX(1);
+}
+/* === 🪶 Floating Profile Effect (for Tailwind Hero) === */
+.floating-wrapper {
+  animation: floatUpDown 6s ease-in-out infinite,
+             rotateSway 10s ease-in-out infinite,
+             glowPulse 3s ease-in-out infinite;
+  transform-style: preserve-3d;
+  transition: transform 0.4s ease;
+}
+
+.floating-wrapper:hover {
+  transform: translateY(-10px) scale(1.05);
+  filter: drop-shadow(0 0 20px rgba(0,255,255,0.6))
+          drop-shadow(0 0 35px rgba(0,255,255,0.3));
+}
+
+.profile-photo {
+  transition: all 0.4s ease;
+  box-shadow: 0 0 15px rgba(0,255,255,0.3),
+              0 0 30px rgba(0,255,255,0.2);
+}
+
+/* Gerakan lembut ke atas-bawah */
+@keyframes floatUpDown {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+
+/* Sedikit rotasi 3D agar tampak hidup */
+@keyframes rotateSway {
+  0%, 100% { transform: rotateY(0deg) rotateX(0deg); }
+  25% { transform: rotateY(3deg) rotateX(1.5deg); }
+  75% { transform: rotateY(-3deg) rotateX(-1.5deg); }
+}
+
+/* Efek glow cyan berdenyut */
+@keyframes glowPulse {
+  0%, 100% {
+    filter: drop-shadow(0 0 10px rgba(0,255,255,0.25))
+            drop-shadow(0 0 25px rgba(0,255,255,0.15));
+  }
+  50% {
+    filter: drop-shadow(0 0 18px rgba(0,255,255,0.6))
+            drop-shadow(0 0 35px rgba(0,255,255,0.3));
+  }
+}
+/* === 🎓 Education Section Styling === */
+.edu-card {
+  background: rgba(0, 20, 30, 0.5);
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  border-radius: 1rem;
+  padding: 2rem 1rem;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.1);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Glow orbit effect saat hover */
+.edu-card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(120deg, rgba(0,255,255,0.4), rgba(0,150,255,0.1), transparent);
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.edu-card:hover::before {
+  opacity: 1;
+  filter: blur(10px);
+}
+
+.edu-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.5),
+              0 0 60px rgba(0, 255, 255, 0.3);
+}
+
+/* Logo */
+.edu-logo-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.edu-logo {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 10px rgba(0,255,255,0.4));
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.edu-card:hover .edu-logo {
+  transform: scale(1.1) rotate(5deg);
+  filter: drop-shadow(0 0 20px rgba(0,255,255,0.8))
+          drop-shadow(0 0 40px rgba(0,255,255,0.5));
+}
+/* === Smooth Section Fade-In Transition === */
+[data-aos] {
+  transition: transform 0.6s ease, opacity 0.6s ease, box-shadow 0.6s ease;
+}
+
+/* === Glow saat elemen muncul === */
+.aos-animate {
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.15);
+}
+
+/* === Animated gradient text (untuk nama atau title) === */
+.gradient-text {
+  background: linear-gradient(90deg, #00ffff, #7f00ff, #00ffff);
+  background-size: 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 6s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0%; }
+  100% { background-position: 200%; }
+}
+#about {
+  position: relative;
+}
+
+#about h2 {
+  text-shadow: 0 0 10px rgba(34, 211, 238, 0.6);
+}
+
+#about div {
+  box-shadow: 0 0 20px rgba(34, 211, 238, 0.15);
+  backdrop-filter: blur(10px);
+}
+
+#about div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(34, 211, 238, 0.25);
+}
